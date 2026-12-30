@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    padding: 2rem;
+    line-height: 1.6;
+    background-color: #fafafa;
+    color: #333;
+}
+mark{
+    background-color: #745d5d;
+    color: bisque;
+    padding: 0.1rem 0.25rem;
+    border-radius: 2px;
+}
+blockquote{
+    margin: 1rem 0;
+    background-color: rgb(150, 150, 150);
+    padding: 1rem 1.5rem;
+    border-right: 4px solid #333;
+    color: #fff;
+    font-style: italic;
+}
+
+
+.color-demo{
+    padding: 0.5rem 0;
+}
+
+.color-demo.name{
+    color: navy;
+}
+.color-demo.hex{
+    color: #745d5d;
+}
+
+
+.color-demo.rgb{
+    color: rgb(34 139 34);
+}
+.color-demo.rgba{
+    background-color: rgba(255, 200, 0, 0.4);
+}
